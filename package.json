@@ -1,0 +1,8 @@
+{
+  "name": "dicee",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix react run dev -- ..",
+    "build": "npm --prefix react run build -- .."
+  }
+}
